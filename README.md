@@ -42,7 +42,7 @@ Both these mods are available in the Latest Release section.
 These mods can both exist in the mods directory and should NOT be merged using the IMM.
 
 I am not saying you must install these mods to use these prospects, however the following side effects will occurr if you startup these prospects without the mods:
-   - You will loose alot of resources in storage containers, since all inventory slots have stack modification of 100, normally this is 20 for most items,so you will loose all those resources.  This is irreversible if the prospect saves without mods, unless you restore original prospect from the GitHub.
+   - You will loose alot of resources in storage containers, since all inventory slots have stack modification of 500, normally this is 20 for most items,so you will loose all those resources.  This is irreversible if the prospect saves without mods, unless you restore original prospect from the GitHub.
    - Some buildings use materials that may may be destroyed by weather effects, so NoWeather mod is beneficial.
    - The mod affects power-generating equipment, as well as water pump delivery, so going in with no mods, you might find you now have insufficient power or water supply to your base equipment.
  
